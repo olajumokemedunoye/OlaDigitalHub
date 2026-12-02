@@ -70,6 +70,12 @@ Shopify and Payhip currently sell different products, so there is no duplication
 
 Recommendation: Option A now. Revisit Option B once Shopify shows real orders from linked traffic.
 
+*Decided 2 December 2026 (Ola delegated the call): Option A, applied in its lightest reversible form.* The store already separated the lines into two collections ("Hiring & Onboarding" and "Practical Work & Everyday Guides"), but the home page featured only the four consumer guides. Changes made in Shopify:
+- The two HR toolkits were added to the home page collection, so the store now leads with HR.
+- Every product now has a product type, "HR Toolkit" or "Everyday Guide", so Shopify sales reports can separate the two lines.
+
+Not done, and not recommended until the consumer line shows real sales: renaming it as a separate brand or moving it to its own store.
+
 **Decision 2 — Kindle exclusivity (urgent).**
 The same products are on Kindle. If any of those titles is enrolled in KDP Select, Amazon requires the digital edition to be exclusive to Amazon for each 90-day term, and the same PDF on Payhip, Gumroad, Nestuge or Selfany breaches that. Amazon can remove the title from Select or take further action on the account.
 Action: in KDP Bookshelf, check the Select status of every title that duplicates a product sold elsewhere. For each one, either turn off auto-renewal and leave Select at the end of the current term, or stop selling that PDF elsewhere. Confirm against current KDP terms.
@@ -148,6 +154,5 @@ Revenue is never inferred from GA4 click events. Only platform order records cou
 Answered 2 December 2026: Shopify is live; Nestuge and Selfany pay in USD; the same products are on Kindle; invoice payment is available.
 
 Still open:
-1. Which Kindle titles are enrolled in KDP Select?
-2. Do you agree with Decision 1, Option A (consumer guides under a separate name on Shopify)?
-3. Payhip, Gumroad, Nestuge, Selfany, Pinterest and LinkedIn need a listing audit against this plan. With no connection from this workspace, that needs exports or screenshots, or a session with your computer attached.
+1. Which Kindle titles are enrolled in KDP Select? This workspace cannot sign in to KDP. Check KDP Bookshelf (the "KDP Select" column shows enrolment per title), or attach your computer to a session through Remote Control in the Claude desktop app so it can be checked in your logged-in browser.
+2. Listing audit for Payhip, Gumroad, Nestuge, Selfany, Pinterest and LinkedIn. No computer is attached and none of these platforms is connected, so the best fit is a product or listings export (CSV) from Payhip and Gumroad, and screenshots of the Nestuge, Selfany, Pinterest and LinkedIn listings. Each will be checked against the pricing rule and the product-to-channel matrix.
