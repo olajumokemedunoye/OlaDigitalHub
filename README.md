@@ -58,11 +58,16 @@ The Executive HR Dashboard includes an Excel workbook and a Word Power BI build 
 Upcoming-product cards and the Academy page open prefilled emails to the business inbox. Visitors must send the email to register their interest. There is no automatic subscription, list storage or success confirmation on the website. Manage received requests in the inbox and reply only about the requested product or Academy launch. Planned prices may change.
 
 ## Site maintenance
-All 17 HTML pages include a description, canonical URL and social sharing metadata. Keep `sitemap.xml` aligned when adding or removing pages.
+All 18 HTML pages include a description, canonical URL and social sharing metadata. Keep `sitemap.xml` aligned when adding or removing pages.
 
 Navigation supports keyboard controls, Escape, outside-click dismissal and viewport changes. Links remain available when JavaScript is disabled. Sample dashboard figures are fixed synthetic values; chart summaries remain readable without Chart.js. The homepage does not randomise its sample metrics.
 
 Product, Academy and article-interest requests use email drafts. They are not automatic subscriptions. Contact submission attempts are not confirmed enquiries.
+
+## Sales system
+`docs/sales-system.md` sets the role of each sales platform (website, Payhip, Shopify, Gumroad, Fiverr, Amazon Kindle, Nestuge, Selfany, Pinterest, LinkedIn), the pricing rule, the corporate offer and the weekly reconciliation routine. Open decisions are listed at the top of that document.
+
+`for-teams.html` is the corporate entry point: team licences, bundles with onboarding and customised builds. It publishes no licence prices; those are confirmed in writing after a scoping call. Its calls to action go to the booking and contact pages, so existing booking and enquiry measurement applies.
 
 ## Local preview
 Open `index.html` in a browser, or run `python3 -m http.server` in this folder.
