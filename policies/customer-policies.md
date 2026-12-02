@@ -9,7 +9,7 @@ These policies cover digital products (templates, dashboards, guides, toolkits, 
 ## 1. Delivery and access
 
 - Digital products are delivered instantly after payment, as a download link on the confirmation page and by email from the platform you bought from.
-- If your download hasn't arrived, check your spam or promotions folder first, then contact us with your order number. We will resend your files within 1 working day.
+- If your download hasn't arrived, check your spam or promotions folder first, then email thegrowthcodebyola@gmail.com with your order number. We will resend your files within 1 working day.
 - Download links may expire under the platform's own rules. If yours has expired, we will reissue it free of charge.
 - Fiverr orders are delivered within the timescale stated in the gig package you ordered.
 
@@ -95,4 +95,6 @@ We only use your details to deliver your order and reply to your messages. We ne
 
 ## 11. Contact
 
-Email us with your order number, the platform you bought from and a short description of what you need.
+Email **thegrowthcodebyola@gmail.com** with your order number, the platform you bought from and a short description of what you need.
+
+Fiverr customers should message us through Fiverr, in line with Fiverr's terms.
