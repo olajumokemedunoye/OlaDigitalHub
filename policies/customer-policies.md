@@ -26,7 +26,7 @@ Because digital files can't be returned once downloaded, all sales are final onc
 
 **Faulty or not as described.** Your statutory rights under the Consumer Rights Act 2015 are not affected. If a product is faulty, corrupted or materially different from its description:
 
-1. Contact us within 30 days of purchase with your order number and a short description of the problem (a screenshot helps).
+1. Contact us as soon as you notice the problem, with your order number and a short description (a screenshot helps). There is no deadline that limits your statutory rights.
 2. We will first repair or replace the file, usually within 2 working days.
 3. If we can't fix it, we will issue a full refund to the original payment method.
 
