@@ -54,6 +54,11 @@ Historical `generate_lead` events from before this change may include contact-fo
 ## Product descriptions and pricing
 The Executive HR Dashboard includes an Excel workbook and a Word Power BI build guide, not a finished .pbix report. The HR KPI Dictionary is a 23-page PDF with 60+ metrics, DAX and SQL examples. Displayed paid-product prices exclude applicable taxes; final totals are shown by Payhip before payment.
 
+## Listing copy and policies
+Publish-ready Payhip copy for the Dashboard, KPI Dictionary and Report Template, plus image plans, pricing reasoning and store fixes, is in `docs/payhip-listings.md`. The product pages in `products/` use the same copy and include Product structured data; update both together.
+
+Product FAQs state these policies: Microsoft desktop apps recommended (Microsoft 365), Google Sheets/Slides/Docs not supported, one licence per organisation (consultants need one per client), and no change-of-mind refunds after download, with replacement or refund for faulty or misdescribed files.
+
 ## Product and Academy interest
 Upcoming-product cards and the Academy page open prefilled emails to the business inbox. Visitors must send the email to register their interest. There is no automatic subscription, list storage or success confirmation on the website. Manage received requests in the inbox and reply only about the requested product or Academy launch. Planned prices may change.
 
