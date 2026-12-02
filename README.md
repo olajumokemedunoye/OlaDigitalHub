@@ -11,6 +11,7 @@ Static HTML/CSS/JS — no build step, no dependencies. Deploys on GitHub Pages.
 | Service | Where it's used |
 |---|---|
 | Payhip (`payhip.com/OlaDigitalHub`) | Direct product links on Templates page; store link in footer |
+| Shopify (`oladigitalhub.myshopify.com`) | Small-team HR toolkits (Hiring Tracker, Onboarding Kit) on Templates page; consumer products are not linked from this site |
 | Fiverr (`fiverr.com/olajumokemed`) | Services page band + footer |
 | Notion (Launch Ops Hub) | Resources page band + footer |
 | Google Forms and email | Contact page embeds the published business enquiry form, with direct email and Gmail compose fallbacks |
@@ -44,7 +45,7 @@ When a product URL changes, update its button in `templates.html` and this table
 | `resource_request_click` | Visitor clicks a free-resource link to Payhip | No — does not confirm download or contact details |
 | `booking_link_click` | Visitor opens the Calendly booking page | No — booking is not confirmed |
 | `generate_lead` | Calendly embedded widget sends `calendly.event_scheduled` from the verified Calendly origin | Yes — scheduled in embedded widget; reconcile with Calendly records |
-| `product_link_click` | Visitor opens a paid-product page on Payhip | No — does not confirm a completed checkout |
+| `product_link_click` | Visitor opens a paid-product page on Payhip or Shopify (`method` names the store) | No — does not confirm a completed checkout |
 | Confirmed enquiry | A recorded Google Form response, an enquiry received in the inbox, or a confirmed Calendly booking | Measure from Forms / inbox / Calendly records; exclude technical tests |
 
 Email draft clicks cannot confirm delivery. The blocked FormSubmit endpoint was replaced by a tested Google Form on 17 October 2026. Count recorded form responses and received inbox messages, excluding audit tests; opening either form or email draft is intent only. Historical `contact_submit_attempt` events remain intent only. The Calendly widget emits `generate_lead` only upon a verified `calendly.event_scheduled` message.

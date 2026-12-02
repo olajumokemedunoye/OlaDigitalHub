@@ -46,11 +46,11 @@ document.addEventListener('click', event => {
 
 // Product-page links express intent; the payment platform confirms orders and refunds.
 document.addEventListener('click', event => {
-  const link = event.target.closest('a.payhip-buy[data-product]');
+  const link = event.target.closest('a.payhip-buy[data-product], a.store-buy[data-product]');
   if (!link || typeof gtag !== 'function') return;
   const price = Number.parseFloat(link.dataset.price) || 0;
   gtag('event', price > 0 ? 'product_link_click' : 'resource_request_click', {
-    method: 'payhip',
+    method: link.dataset.store || 'payhip',
     confirmation_status: 'unconfirmed',
     currency: 'GBP',
     value: price,
