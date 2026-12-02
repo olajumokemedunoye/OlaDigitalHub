@@ -25,7 +25,7 @@ Checked directly: Shopify (admin and analytics), Fiverr (public gigs), and the p
 | Shopify has no real sales yet | One order in 12 months containing all six products at £0 net, consistent with a test order. 26 sessions in 90 days, all direct; no referral traffic | Shopify is live but not part of any traffic route. The website did not link to it |
 | Fiverr is the entry tier, priced well below the website services | Three gigs at US$25–195 (data analysis, Power BI dashboard, branded Excel dashboard) against £799–£2,500 for website builds | Acceptable as a deliberately narrow entry point, but corporate buyers who see both will anchor on the lower figure. Keep Fiverr packages tightly scoped (they already are) and never reference Fiverr prices in B2B proposals |
 | Nestuge and Selfany pay out in US dollars | Ola's confirmation | Platform pricing is a USD price derived from GBP |
-| The same products are on Kindle | Ola's confirmation | Exclusivity risk if any of those titles is enrolled in KDP Select (Decision 2) |
+| The same products are on Kindle | Ola's confirmation | No risk today: Ola confirmed no title is enrolled in KDP Select (Decision 2, closed) |
 | Gumroad mirrors the catalogue | Public store: 10 products in two sections, "HR reporting and People Analytics" (6) and "Practical work and everyday guides" (4). Names and prices load only in a browser and could not be read | Gumroad runs the same two-line split as Payhip. Price parity still needs confirming |
 | Nestuge store is live | oladigitalhub.nestuge.com; description covers HR templates, analytics services and everyday guides | Listings load only in a browser and could not be read |
 | Substack is a tenth channel, and already the best-instrumented one | Notes link straight to Payhip product pages with full UTM tags (`utm_source=substack`). 1 subscriber; profile set to `noindex` | The UTM discipline here is the standard to copy to Pinterest and LinkedIn. Audience is not yet large enough to judge |
@@ -58,7 +58,7 @@ The website is the hub. Owned channels (Pinterest, LinkedIn) point to the websit
 | **Shopify** | Secondary storefront until Decision 1 is settled | — | Same as Payhip | Not linked from the website; prices kept identical to Payhip; no new products added while both run |
 | **Gumroad** | Marketplace discovery among creator/analyst buyers; tiered licence versions | — | Marketplace-originated orders | Same price as Payhip; list a curated subset, not the full catalogue |
 | **Fiverr** | Productised services: dashboard builds, customisation, consultations | — (stays on Fiverr) | Orders, average order value, repeat buyers | Fiverr's terms prohibit moving buyers off-platform; never pitch the website inside Fiverr messages |
-| **Amazon Kindle** | Organic search discovery and authority | Website free resource (via back matter) | Units, page reads, website visits from book links | Same products are listed: confirm KDP Select status per title now (Decision 2) |
+| **Amazon Kindle** | Organic search discovery and authority | Website free resource (via back matter) | Units, page reads, website visits from book links | Stay out of KDP Select while the same products are sold elsewhere (Decision 2) |
 | **Nestuge** | Additional distribution and affiliate reach; USD payout | — | Orders, affiliate-driven orders | USD price set from the GBP price using one documented exchange rate, reviewed quarterly |
 | **Selfany** | Additional distribution; USD payout | — | Orders | Same rule as Nestuge; drop after 90 days if it duplicates Nestuge buyers without adding volume |
 | **Pinterest** | Organic acquisition for templates and checklists | Website product and free-resource pages | Outbound clicks → website sessions → free downloads | Pins link to the website with UTM tags, never directly to Payhip |
@@ -82,9 +82,9 @@ Recommendation: Option A now, then decide between B and C at the 90-day review o
 
 Not done: renaming the consumer line as a separate brand. Revisit only if those guides start selling.
 
-**Decision 2 — Kindle exclusivity (urgent).**
-The same products are on Kindle. If any of those titles is enrolled in KDP Select, Amazon requires the digital edition to be exclusive to Amazon for each 90-day term, and the same PDF on Payhip, Gumroad, Nestuge or Selfany breaches that. Amazon can remove the title from Select or take further action on the account.
-Action: in KDP Bookshelf, check the Select status of every title that duplicates a product sold elsewhere. For each one, either turn off auto-renewal and leave Select at the end of the current term, or stop selling that PDF elsewhere. Confirm against current KDP terms.
+**Decision 2 — Kindle exclusivity. Closed 2 December 2026.**
+Ola confirmed that no Kindle title is enrolled in KDP Select, so selling the same products on Payhip, Shopify, Gumroad, Nestuge and Selfany does not conflict with Amazon's terms.
+Standing rule: do not enrol any title in KDP Select (including via Kindle Unlimited prompts in KDP) while the same content is sold on another platform. Select requires digital exclusivity to Amazon for each 90-day term.
 
 **Decision 3 — Nestuge and Selfany.**
 Both pay out in US dollars. Set one USD price per product from the GBP list price at a documented exchange rate. Start with one platform; add the second only if it brings buyers the first does not.
@@ -96,9 +96,9 @@ Current live products (prices as listed on the website):
 | Product | Price | Website | Checkout | Gumroad | Nestuge / Selfany | Kindle | Fiverr | Pinterest | LinkedIn |
 |---|---|---|---|---|---|---|---|---|---|
 | Executive HR Dashboard | £79 | ● | Payhip | ● | ● | — | Upsell: customisation gig | ● | ● B2B |
-| HR KPI Dictionary | £49 | ● | Payhip | ● | ● | If listed: check Select status | — | ● | ● |
+| HR KPI Dictionary | £49 | ● | Payhip | ● | ● | Listed (not in Select) | — | ● | ● |
 | Executive HR Report Template | £29 | ● | Payhip | ● | ● | — | Upsell: board-pack gig | ● | ● |
-| HR Analytics Fundamentals | £20 | ● | Payhip | ● | ● | If listed: check Select status | — | ● | ● |
+| HR Analytics Fundamentals | £20 | ● | Payhip | ● | ● | Listed (not in Select) | — | ● | ● |
 | HR Dashboard Launch Checklist | Free | ● | Payhip (free) | — | — | Back-matter lead magnet | — | ● lead magnet | ● lead magnet |
 | HR KPI Cheat Sheet | Free | ● | Payhip (free) | — | — | Back-matter lead magnet | — | ● lead magnet | ● lead magnet |
 | Small Team Hiring Tracker | £12 | ● | Payhip (also on Shopify) | Optional | ● | — | — | ● | — |
@@ -139,7 +139,7 @@ Revenue is never inferred from GA4 click events. Only platform order records cou
 
 | Weeks | Focus | Output | Exit check |
 |---|---|---|---|
-| 1–3 | Foundations | KDP Select status checked per title; Decisions 1–3 made; pricing rule applied; UTM convention live; For Teams page published; licence terms drafted | Every live listing matches the website price |
+| 1–3 | Foundations | Decisions 1–3 made (Decision 2 closed); pricing rule applied; UTM convention live; For Teams page published; licence terms drafted | Every live listing matches the website price |
 | 4–6 | Demand channels | LinkedIn profile and Featured section point to For Teams; 10–15 Pinterest pins to product and free-resource pages; Fiverr gigs aligned to the services ladder | UTM-tagged sessions visible in GA4 |
 | 7–9 | Marketplaces | Curated Gumroad listings; first local-currency platform live; Kindle manuscript in progress | Orders reconcile to platform records |
 | 10–13 | Review | First monthly review; keep / fix / stop call per platform; publish team-licence price if three or more conversations support it | Written decision for each platform |
@@ -151,7 +151,7 @@ Revenue is never inferred from GA4 click events. Only platform order records cou
 | Maintenance load across nine listings | Curated subsets on marketplaces; one master product sheet as source of truth for copy and price |
 | Price drift between platforms | Pricing rule plus monthly listing audit |
 | Fiverr account risk from off-platform contact | Keep Fiverr self-contained; corporate leads come through LinkedIn and the website |
-| KDP Select exclusivity breach | Distinct book edition; confirm terms before enrolment |
+| KDP Select exclusivity breach | No title is enrolled; keep it that way while content is sold elsewhere |
 | Over-claiming results to corporate buyers | Use only verified outcomes; no invented case-study metrics |
 | Buyers sending employee data in enquiries | The For Teams page repeats the existing warning against sharing personal or sensitive HR data |
 
@@ -160,6 +160,6 @@ Revenue is never inferred from GA4 click events. Only platform order records cou
 Answered 2 December 2026: Shopify is live; Nestuge and Selfany pay in USD; the same products are on Kindle; invoice payment is available.
 
 Still open:
-1. **Kindle.** The Kindle Unlimited title found by public search ("The Grocery Reset" by Alex Vance) is not Ola's, so no Select conflict has been found. Ola's own Kindle titles could not be identified publicly. Check the "KDP Select" column in KDP Bookshelf for every title that is also sold on Payhip, Shopify, Gumroad, Nestuge or Selfany.
+1. ~~Kindle Select status~~ Resolved 2 December 2026: no title is enrolled in KDP Select. (The Kindle Unlimited title found by public search, "The Grocery Reset" by Alex Vance, is not Ola's.)
 2. **Signed-in dashboards** (Payhip, Gumroad, Selfany, Nestuge, Pinterest, KDP, LinkedIn, Substack) cannot be opened from a cloud session. To let Claude work inside them, open the Claude desktop app on your computer, go to Settings → Claude Code → Remote Control, share a folder, and start a session attached to it; that session can use your logged-in browser. Otherwise, product exports (CSV) from Payhip, Gumroad and Nestuge are enough for the price-parity check.
 3. **LinkedIn:** create or confirm the OlaDigitalHub Company Page (the website's contact page already links to `linkedin.com/company/oladigitalhub`) and retire the separate "Ola Digital Hub" personal profile.
