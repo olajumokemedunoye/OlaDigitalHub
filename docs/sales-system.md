@@ -14,25 +14,28 @@ The fix is to give every platform **one job**. Each platform either *creates dem
 
 ## What the audit found (2 December 2026)
 
-Checked directly: Shopify (admin and analytics) and Fiverr (public gigs). Payhip, Gumroad, KDP, Nestuge, Selfany, Pinterest and LinkedIn have no connection from this workspace, so they were not inspected.
+Checked directly: Shopify (admin and analytics), Fiverr (public gigs), the public Payhip store and a public Amazon search. Gumroad, KDP, Nestuge, Selfany, Pinterest and LinkedIn have no connection from this workspace, so they were not inspected.
 
 | Finding | Evidence | Implication |
 |---|---|---|
-| Shopify and Payhip sell **different** catalogues, not the same one | Shopify: 6 active products, none of the six website HR products. Two are HR toolkits for small teams (Hiring Tracker £12, Onboarding Kit £15); four are consumer guides (meal planning, decluttering, freelancer invoicing, CV/interview workbook) | No duplicate-store problem today. The real issue is brand: the OlaDigitalHub name is selling grocery and decluttering guides next to executive People Analytics |
+| Payhip sells **everything**; Shopify duplicates part of it | Payhip public store: 12 products in three collections (HR Reporting & Analytics, Hiring & Onboarding, Practical Work & Everyday Guides). Shopify: 6 of those 12 (two small-team HR toolkits, four consumer guides), at identical prices | Same product, two checkouts. Prices are consistent, but sales history and customer lists are split, and Shopify adds a subscription for products Payhip already sells. *Corrects an earlier version of this table, which said the catalogues did not overlap; that was based on Shopify data alone* |
+| The professional and consumer lines share one brand on both stores | Payhip's store description covers "small teams, HR reporting and everyday planning" | The OlaDigitalHub name sells meal planning and decluttering next to executive People Analytics |
+| The Payhip store page is set to `noindex` | Public page metadata | Search engines are told not to list the store page; check whether that is a Payhip store setting you chose |
+| Product naming differs between site and store | Website "Executive HR Report Template"; Payhip "Monthly HR Report Template — 12-Slide Board Deck…" | Align to one name so buyers and reviews connect |
 | Shopify has no real sales yet | One order in 12 months containing all six products at £0 net, consistent with a test order. 26 sessions in 90 days, all direct; no referral traffic | Shopify is live but not part of any traffic route. The website did not link to it |
 | Fiverr is the entry tier, priced well below the website services | Three gigs at US$25–195 (data analysis, Power BI dashboard, branded Excel dashboard) against £799–£2,500 for website builds | Acceptable as a deliberately narrow entry point, but corporate buyers who see both will anchor on the lower figure. Keep Fiverr packages tightly scoped (they already are) and never reference Fiverr prices in B2B proposals |
 | Nestuge and Selfany pay out in US dollars | Ola's confirmation | Platform pricing is a USD price derived from GBP |
 | The same products are on Kindle | Ola's confirmation | Exclusivity risk if any of those titles is enrolled in KDP Select (Decision 2) |
 | Invoice payment is available | Ola's confirmation | The For Teams page now states that organisations can pay by invoice |
 
-**Changes made as a result:** the two Shopify HR toolkits are now listed on the website's Templates page under "For small teams", with outbound clicks tracked as `product_link_click` (`method: shopify`). The four consumer products are deliberately not linked from the professional site.
+**Changes made as a result:** the two small-team HR toolkits are now listed on the website's Templates page under "For small teams", linked to their **Payhip** pages so every website purchase goes through one checkout. The four consumer products are deliberately not linked from the professional site.
 
 ## 1. Operating model
 
 ```
 DEMAND                       DECISION                       CONVERSION
-Pinterest  ─┐                                               ┌─ Payhip: professional HR line   
-LinkedIn   ─┼──►  Website (product pages, For Teams page) ──┼─ Shopify: small-team HR toolkits
+Pinterest  ─┐                                               ┌─ Payhip: single checkout         
+LinkedIn   ─┼──►  Website (product pages, For Teams page) ──┼─ (Shopify: secondary storefront, not linked)
                                                             ├─ Calendly → proposal → invoice (B2B)
 Kindle     ─┘     – one source of truth for price & scope   └─ Fiverr gigs (services, on-platform)
 
@@ -47,8 +50,8 @@ The website is the hub. Owned channels (Pinterest, LinkedIn) point to the websit
 | Platform | Job | Sends traffic to | Primary metric | Rule that keeps it in its lane |
 |---|---|---|---|---|
 | **Website** | Hub: price, scope, credibility | Canonical checkout, Calendly | Product-page visits → `product_link_click` | Only place where full catalogue and B2B offer live |
-| **Payhip** | Checkout for the professional HR analytics line and bundles | — | Confirmed orders, net revenue, refunds | Each product has exactly one checkout; the website links to that one |
-| **Shopify** | Checkout for small-team HR toolkits; home for the consumer line (Decision 1) | — | Same as Payhip | One product, one store: do not add the Payhip HR products to Shopify while both run |
+| **Payhip** | Single checkout for every product the website links | — | Confirmed orders, net revenue, refunds | Each product has exactly one checkout; the website links to that one |
+| **Shopify** | Secondary storefront until Decision 1 is settled | — | Same as Payhip | Not linked from the website; prices kept identical to Payhip; no new products added while both run |
 | **Gumroad** | Marketplace discovery among creator/analyst buyers; tiered licence versions | — | Marketplace-originated orders | Same price as Payhip; list a curated subset, not the full catalogue |
 | **Fiverr** | Productised services: dashboard builds, customisation, consultations | — (stays on Fiverr) | Orders, average order value, repeat buyers | Fiverr's terms prohibit moving buyers off-platform; never pitch the website inside Fiverr messages |
 | **Amazon Kindle** | Organic search discovery and authority | Website free resource (via back matter) | Units, page reads, website visits from book links | Same products are listed: confirm KDP Select status per title now (Decision 2) |
@@ -60,21 +63,19 @@ The website is the hub. Owned channels (Pinterest, LinkedIn) point to the websit
 ## 3. Decisions required
 
 **Decision 1 — What Shopify is for.**
-Shopify and Payhip currently sell different products, so there is no duplication to remove. The decision is about brand.
+Payhip already sells all 12 products; Shopify duplicates six of them at the same prices and has recorded no real sales.
 
 | Option | What it means | Trade-off |
 |---|---|---|
-| A. Split by audience *(recommended)* | Payhip carries the professional HR analytics line; Shopify carries the small-team HR toolkits. Move the four consumer guides to a separately named collection or sub-brand so "OlaDigitalHub" stays tied to People Analytics | Some rework on Shopify; protects credibility with corporate buyers |
-| B. Consolidate on Shopify | Move the Payhip products to Shopify and retire the Payhip store | One store and customer list; costs a migration of links, README and tracking |
-| C. Leave as is | Both stores, mixed consumer and professional catalogue under one name | Least effort; weakest positioning for the B2B offer |
+| A. Payhip as the single checkout; Shopify kept as a secondary storefront *(applied now)* | Website links only to Payhip. Shopify stays live, unlinked, at identical prices | No migration; one sales record for website traffic. Shopify keeps costing its subscription |
+| B. Consolidate on Payhip; close Shopify | Cancel the Shopify plan once its remaining value is confirmed | Lowest cost and effort; gives up Shopify's storefront and app ecosystem |
+| C. Consolidate on Shopify | Move all 12 products to Shopify, repoint links, retire Payhip | Stronger branded store; migration work and a subscription carrying every sale |
 
-Recommendation: Option A now. Revisit Option B once Shopify shows real orders from linked traffic.
+Recommendation: Option A now, then decide between B and C at the 90-day review on evidence. If Shopify still has no orders from its own traffic by then, choose B.
 
-*Decided 2 December 2026 (Ola delegated the call): Option A, applied in its lightest reversible form.* The store already separated the lines into two collections ("Hiring & Onboarding" and "Practical Work & Everyday Guides"), but the home page featured only the four consumer guides. Changes made in Shopify:
-- The two HR toolkits were added to the home page collection, so the store now leads with HR.
-- Every product now has a product type, "HR Toolkit" or "Everyday Guide", so Shopify sales reports can separate the two lines.
+*Applied 2 December 2026 (Ola delegated the call).* Website product links all go to Payhip. In Shopify, the two HR toolkits were added to the home page so the storefront leads with HR, and every product now has a product type ("HR Toolkit" or "Everyday Guide") so sales reports separate the lines. Both changes are reversible in Shopify admin.
 
-Not done, and not recommended until the consumer line shows real sales: renaming it as a separate brand or moving it to its own store.
+Not done: renaming the consumer line as a separate brand. Revisit only if those guides start selling.
 
 **Decision 2 — Kindle exclusivity (urgent).**
 The same products are on Kindle. If any of those titles is enrolled in KDP Select, Amazon requires the digital edition to be exclusive to Amazon for each 90-day term, and the same PDF on Payhip, Gumroad, Nestuge or Selfany breaches that. Amazon can remove the title from Select or take further action on the account.
@@ -95,8 +96,8 @@ Current live products (prices as listed on the website):
 | HR Analytics Fundamentals | £20 | ● | Payhip | ● | ● | If listed: check Select status | — | ● | ● |
 | HR Dashboard Launch Checklist | Free | ● | Payhip (free) | — | — | Back-matter lead magnet | — | ● lead magnet | ● lead magnet |
 | HR KPI Cheat Sheet | Free | ● | Payhip (free) | — | — | Back-matter lead magnet | — | ● lead magnet | ● lead magnet |
-| Small Team Hiring Tracker | £12 | ● | Shopify checkout | Optional | ● | — | — | ● | — |
-| New Starter Onboarding Kit | £15 | ● | Shopify checkout | Optional | ● | — | — | ● | — |
+| Small Team Hiring Tracker | £12 | ● | Payhip (also on Shopify) | Optional | ● | — | — | ● | — |
+| New Starter Onboarding Kit | £15 | ● | Payhip (also on Shopify) | Optional | ● | — | — | ● | — |
 | Team / organisation licences | On scope | ● For Teams page | — | Optional versions | — | — | — | — | ● primary |
 | Customised dashboard builds | £799 – £2,500 | ● Services | — | — | — | — | ● entry gig | — | ● primary |
 
@@ -154,5 +155,5 @@ Revenue is never inferred from GA4 click events. Only platform order records cou
 Answered 2 December 2026: Shopify is live; Nestuge and Selfany pay in USD; the same products are on Kindle; invoice payment is available.
 
 Still open:
-1. Which Kindle titles are enrolled in KDP Select? This workspace cannot sign in to KDP. Check KDP Bookshelf (the "KDP Select" column shows enrolment per title), or attach your computer to a session through Remote Control in the Claude desktop app so it can be checked in your logged-in browser.
-2. Listing audit for Payhip, Gumroad, Nestuge, Selfany, Pinterest and LinkedIn. No computer is attached and none of these platforms is connected, so the best fit is a product or listings export (CSV) from Payhip and Gumroad, and screenshots of the Nestuge, Selfany, Pinterest and LinkedIn listings. Each will be checked against the pricing rule and the product-to-channel matrix.
+1. **Kindle.** A public Amazon search found "The Grocery Reset: An Easy Meal Planning System…" (ASIN B0H8JT4H62, published 11 July 2026) listed under the author name *Alex Vance* and available in Kindle Unlimited, which means it is enrolled in KDP Select. If that is your pen name and the same content as the Payhip and Shopify product, it breaches Select exclusivity today. Confirm whether Alex Vance is you. No other matching titles were found by public search. KDP itself cannot be checked from here: use KDP Bookshelf, or attach your computer through Remote Control in the Claude desktop app.
+2. **Listing audit** for Gumroad, Nestuge, Selfany, Pinterest and LinkedIn. None is connected and no computer is attached. Share each store's public URL (the fastest option, since public pages can be checked from here), or exports and screenshots.
