@@ -14,7 +14,7 @@ The fix is to give every platform **one job**. Each platform either *creates dem
 
 ## What the audit found (2 December 2026)
 
-Checked directly: Shopify (admin and analytics), Fiverr (public gigs), the public Payhip store and a public Amazon search. Gumroad, KDP, Nestuge, Selfany, Pinterest and LinkedIn have no connection from this workspace, so they were not inspected.
+Checked directly: Shopify (admin and analytics), Fiverr (public gigs), and the public pages of Payhip, Gumroad, Nestuge, Substack and LinkedIn. KDP, Selfany and Pinterest could not be checked: their pages need Ola's login, and no public store page was found.
 
 | Finding | Evidence | Implication |
 |---|---|---|
@@ -26,6 +26,10 @@ Checked directly: Shopify (admin and analytics), Fiverr (public gigs), the publi
 | Fiverr is the entry tier, priced well below the website services | Three gigs at US$25–195 (data analysis, Power BI dashboard, branded Excel dashboard) against £799–£2,500 for website builds | Acceptable as a deliberately narrow entry point, but corporate buyers who see both will anchor on the lower figure. Keep Fiverr packages tightly scoped (they already are) and never reference Fiverr prices in B2B proposals |
 | Nestuge and Selfany pay out in US dollars | Ola's confirmation | Platform pricing is a USD price derived from GBP |
 | The same products are on Kindle | Ola's confirmation | Exclusivity risk if any of those titles is enrolled in KDP Select (Decision 2) |
+| Gumroad mirrors the catalogue | Public store: 10 products in two sections, "HR reporting and People Analytics" (6) and "Practical work and everyday guides" (4). Names and prices load only in a browser and could not be read | Gumroad runs the same two-line split as Payhip. Price parity still needs confirming |
+| Nestuge store is live | oladigitalhub.nestuge.com; description covers HR templates, analytics services and everyday guides | Listings load only in a browser and could not be read |
+| Substack is a tenth channel, and already the best-instrumented one | Notes link straight to Payhip product pages with full UTM tags (`utm_source=substack`). 1 subscriber; profile set to `noindex` | The UTM discipline here is the standard to copy to Pinterest and LinkedIn. Audience is not yet large enough to judge |
+| Two LinkedIn identities | A personal profile (Olajumoke Medunoye) and a second *personal-type* profile named "Ola Digital Hub" (42 connections) | LinkedIn's terms require profiles to belong to real people; a business belongs on a Company Page. Move the brand to a Company Page and close the second profile, or the account risks restriction and splits followers |
 | Invoice payment is available | Ola's confirmation | The For Teams page now states that organisations can pay by invoice |
 
 **Changes made as a result:** the two small-team HR toolkits are now listed on the website's Templates page under "For small teams", linked to their **Payhip** pages so every website purchase goes through one checkout. The four consumer products are deliberately not linked from the professional site.
@@ -58,6 +62,7 @@ The website is the hub. Owned channels (Pinterest, LinkedIn) point to the websit
 | **Nestuge** | Additional distribution and affiliate reach; USD payout | — | Orders, affiliate-driven orders | USD price set from the GBP price using one documented exchange rate, reviewed quarterly |
 | **Selfany** | Additional distribution; USD payout | — | Orders | Same rule as Nestuge; drop after 90 days if it duplicates Nestuge buyers without adding volume |
 | **Pinterest** | Organic acquisition for templates and checklists | Website product and free-resource pages | Outbound clicks → website sessions → free downloads | Pins link to the website with UTM tags, never directly to Payhip |
+| **Substack** | Short educational notes that link to product pages | Payhip product pages (UTM-tagged) | Clicks and subscribers | Keep the existing UTM convention; post the same insight as LinkedIn, adapted, not duplicated word for word |
 | **LinkedIn** | Professional and corporate acquisition | For Teams page, Book a Call | Profile visits, enquiries, discovery calls booked | Educational posts; the offer sits in the profile, Featured section and comments, not in every post |
 
 ## 3. Decisions required
@@ -155,5 +160,6 @@ Revenue is never inferred from GA4 click events. Only platform order records cou
 Answered 2 December 2026: Shopify is live; Nestuge and Selfany pay in USD; the same products are on Kindle; invoice payment is available.
 
 Still open:
-1. **Kindle.** A public Amazon search found "The Grocery Reset: An Easy Meal Planning System…" (ASIN B0H8JT4H62, published 11 July 2026) listed under the author name *Alex Vance* and available in Kindle Unlimited, which means it is enrolled in KDP Select. If that is your pen name and the same content as the Payhip and Shopify product, it breaches Select exclusivity today. Confirm whether Alex Vance is you. No other matching titles were found by public search. KDP itself cannot be checked from here: use KDP Bookshelf, or attach your computer through Remote Control in the Claude desktop app.
-2. **Listing audit** for Gumroad, Nestuge, Selfany, Pinterest and LinkedIn. None is connected and no computer is attached. Share each store's public URL (the fastest option, since public pages can be checked from here), or exports and screenshots.
+1. **Kindle.** The Kindle Unlimited title found by public search ("The Grocery Reset" by Alex Vance) is not Ola's, so no Select conflict has been found. Ola's own Kindle titles could not be identified publicly. Check the "KDP Select" column in KDP Bookshelf for every title that is also sold on Payhip, Shopify, Gumroad, Nestuge or Selfany.
+2. **Signed-in dashboards** (Payhip, Gumroad, Selfany, Nestuge, Pinterest, KDP, LinkedIn, Substack) cannot be opened from a cloud session. To let Claude work inside them, open the Claude desktop app on your computer, go to Settings → Claude Code → Remote Control, share a folder, and start a session attached to it; that session can use your logged-in browser. Otherwise, product exports (CSV) from Payhip, Gumroad and Nestuge are enough for the price-parity check.
+3. **LinkedIn:** create or confirm the OlaDigitalHub Company Page (the website's contact page already links to `linkedin.com/company/oladigitalhub`) and retire the separate "Ola Digital Hub" personal profile.
