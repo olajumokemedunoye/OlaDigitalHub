@@ -221,3 +221,57 @@ Questions answered within one business day. Download it now and go into your nex
 > A board doesn't need more charts. It needs to know what changed, why, and what you recommend.
 >
 > I built the Monthly HR Report Template around that order: a 12-slide PowerPoint deck, a matching Word pre-read, and commentary prompts for each section so the explanation is written before the meeting, not improvised in it. Link in the comments.
+
+---
+
+## 4. HR Analytics Fundamentals (£20)
+
+The current Payhip description is accurate and well structured. The changes below are to the title, the opening and the store settings.
+
+**Title**
+HR Analytics Fundamentals | Beginner's Guide to People Analytics with a 30-Day Action Plan (PDF)
+
+**SEO title:** HR Analytics for Beginners | People Analytics Guide (PDF)
+**SEO description:** An 11-page HR analytics guide for beginners: data quality checks, core workforce metrics, a worked example and a 30-day action plan for your first project.
+
+**New opening (replace the first two lines)**
+Most first people analytics projects stall because they start with the data rather than the question. This guide gives you a sequence to follow instead: start with a business question, check your sources, define the metrics, and turn what you find into a clear next action.
+
+Keep the existing "Inside" list, then add before the closing line:
+Not sure it's right for you? Use the Preview button to read a sample first.
+
+**Tags:** HR analytics, people analytics, HR metrics, workforce analytics, HR data, beginner guide, HR reporting, attrition, action plan, eBook
+
+**Fixes:** remove the "On Sale" badge; add three or four gallery images (contents page, the worked example, the 30-day plan), because there is currently one image.
+
+**Pricing:** keep £20. It is the entry point to the paid range and the natural first purchase after a free download.
+
+---
+
+## 5. Free HR KPI Cheat Sheet (free)
+
+**Title**
+Free HR KPI Cheat Sheet | The 10 HR Metrics Your Board Will Ask About (PDF)
+
+The description is already clear. Two changes:
+1. Add a line before "Free download": "Download it, check your current report against the list, and agree the definitions with your team before the next board pack."
+2. Turn the last line into a direct cross-sell: "Need more than ten? The HR KPI Dictionary covers more than 60 workforce metrics with DAX and SQL examples." Link it to the Dictionary.
+
+**Tags:** HR KPIs, HR metrics, free download, board report, people analytics, attrition, cost per hire, HR reporting
+
+**Lead capture:** these free downloads are your best source of buyers. In Payhip, make sure free downloads collect the email address and that buyers can opt in to updates. Then send one follow-up a few days later offering the Dictionary or the Complete HR Reporting Kit, with a time-limited coupon.
+
+---
+
+## 6. Free HR Dashboard Launch Checklist (free)
+
+**Title**
+Free HR Dashboard Launch Checklist | What to Build First, and in What Order (PDF)
+
+The description is already clear. Add one line before "Free download": "Most dashboards lose credibility in the first month, through duplicate IDs, numbers that don't match Finance, or definitions nobody agreed. This checklist is designed to catch those before you share anything."
+
+Add a closing cross-sell: "Want a ready-made structure instead? The Executive HR Dashboard gives you a monthly workforce report in Excel."
+
+**Tags:** HR dashboard, checklist, free download, people analytics, Power BI, Excel, HR reporting, data quality
+
+**Lead capture:** same as the Cheat Sheet. Follow up with the Executive HR Dashboard.
