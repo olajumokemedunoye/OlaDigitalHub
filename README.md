@@ -63,11 +63,11 @@ Product FAQs state these policies: Microsoft desktop apps recommended (Microsoft
 Upcoming-product cards and the Academy page open prefilled emails to the business inbox. Visitors must send the email to register their interest. There is no automatic subscription, list storage or success confirmation on the website. Manage received requests in the inbox and reply only about the requested product or Academy launch. Planned prices may change.
 
 ## Site maintenance
-All 17 HTML pages include a description, canonical URL and social sharing metadata. Keep `sitemap.xml` aligned when adding or removing pages.
+All 23 HTML pages include a description, canonical URL and social sharing metadata. Blog articles live in `blog/` and include Article structured data. Keep `sitemap.xml` aligned when adding or removing pages.
 
 Navigation supports keyboard controls, Escape, outside-click dismissal and viewport changes. Links remain available when JavaScript is disabled. Sample dashboard figures are fixed synthetic values; chart summaries remain readable without Chart.js. The homepage does not randomise its sample metrics.
 
-Product, Academy and article-interest requests use email drafts. They are not automatic subscriptions. Contact submission attempts are not confirmed enquiries.
+Product and Academy interest requests use email drafts. Free-resource buttons on the Resources page, blog and articles link to the HR KPI Cheat Sheet on Payhip and emit `resource_request_click`. They are not automatic subscriptions. Contact submission attempts are not confirmed enquiries.
 
 ## Local preview
 Open `index.html` in a browser, or run `python3 -m http.server` in this folder.
