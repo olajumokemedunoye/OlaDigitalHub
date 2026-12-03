@@ -85,3 +85,15 @@ Payhip is an off-site checkout. Product button `product_link_click` indicates ou
 Paid product links now emit `product_link_click`, never `begin_checkout` or `purchase`. Historical begin_checkout events on this site represent product-link intent. The five standalone product pages now load GA4 and the shared product-click listener. HR Analytics Fundamentals is listed on the Templates page. Paid resources appear before the free resources.
 
 The booking page now uses Calendly\'s standard JavaScript inline widget; the previous bare iframe did not support documented postMessage tracking. The booking listener verifies the Calendly origin and the widget iframe source, and deduplicates repeated booking messages. External-calendar bookings still require reconciliation with Calendly. No test appointment was created. See https://calendly.com/help/advanced-calendly-embed-for-developers .
+
+## Offer structure (December 2026)
+One buyer: HR leads in organisations of 50–2,000 employees who report workforce numbers to leadership. One problem: the monthly board people report. Services follow a single ladder, with the Health Check as the only cold-entry point:
+
+| Step | Offer | Price |
+|---|---|---|
+| 1 | HR Reporting Health Check (written findings, three priority changes, 30-minute walkthrough, 5 working days) | £199 |
+| 2 | Board HR Report | £500 |
+| 3 | Executive HR Dashboard Build | from £799 |
+| 4 | Monthly Analytics Partner (after a Health Check or Build) | from £750 / month |
+
+The services page lists only products that are live on Payhip. Do not list products, bundles or subscriptions until their Payhip page exists. Keep `services.html`, `fractional-analytics.html` and the homepage flagship section aligned when prices change.
