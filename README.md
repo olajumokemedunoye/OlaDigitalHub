@@ -37,6 +37,9 @@ The six product buttons on `templates.html` already use direct Payhip product li
 
 When a product URL changes, update its button in `templates.html` and this table. Keep its `data-product` and `data-price` attributes aligned with the product.
 
+## Analytics consent
+`js/consent.js` loads Google Analytics only after a visitor accepts it, on every page. Load it in the `<head>` of any new page instead of adding the Google tag directly. Rejecting, or not choosing, sends nothing. GA4 therefore undercounts visits and events from the date this went live, so don't compare totals directly with earlier periods.
+
 ## Reporting definitions
 | Event / measure | Meaning | Confirmed enquiry or sale? |
 |---|---|---|
