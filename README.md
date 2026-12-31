@@ -63,7 +63,7 @@ Product FAQs state these policies: Microsoft desktop apps recommended (Microsoft
 Upcoming-product cards and the Academy page open prefilled emails to the business inbox. Visitors must send the email to register their interest. There is no automatic subscription, list storage or success confirmation on the website. Manage received requests in the inbox and reply only about the requested product or Academy launch. Planned prices may change.
 
 ## Site maintenance
-All 23 HTML pages include a description, canonical URL and social sharing metadata. Blog articles live in `blog/` and include Article structured data. Keep `sitemap.xml` aligned when adding or removing pages.
+All 25 HTML pages include a description, canonical URL and social sharing metadata. Blog articles live in `blog/` and include Article structured data. Keep `sitemap.xml` aligned when adding or removing pages. Update `privacy.html` whenever a service that handles personal information is added or removed.
 
 Navigation supports keyboard controls, Escape, outside-click dismissal and viewport changes. Links remain available when JavaScript is disabled. Sample dashboard figures are fixed synthetic values; chart summaries remain readable without Chart.js. The homepage does not randomise its sample metrics.
 
